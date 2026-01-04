@@ -1,0 +1,111 @@
+/* =========================
+   SEARCH PAGE (MOBILE FIRST)
+   ========================= */
+
+.search-page {
+  width: 100%;
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  box-sizing: border-box;
+}
+
+/* MAIN CONTENT */
+.search-main {
+  width: 100%;
+}
+
+/* SIDEBAR */
+.search-sidebar {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   PROPERTY GRID
+   ========================= */
+
+.property-grid {
+  display: inline;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.property-card {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* =========================
+   BUTTONS (PROFESSIONAL)
+   ========================= */
+
+button {
+  background-color: #111827;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 0.6rem 1.6rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  background-color: #32b8fa;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =========================
+   TABLET (≥ 768px)
+   ========================= */
+
+@media (min-width: 768px) {
+  .search-page {
+    padding: 2rem 1.5rem;
+  }
+
+  .property-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* =========================
+   DESKTOP (≥ 1024px)
+   ========================= */
+
+@media (min-width: 1024px) {
+  .search-page {
+    max-width: 1300px;
+    margin: 0 auto;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2.5rem;
+  }
+
+  .search-main {
+    flex: 3;
+  }
+
+  .search-sidebar {
+    flex: 1;
+    position: sticky;
+    top: 1.5rem;
+  }
+
+  .property-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

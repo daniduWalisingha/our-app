@@ -1,0 +1,103 @@
+/* =========================
+   FOOTER WRAPPER
+   ========================= */
+footer {
+  width: 100%;
+  background-color: #111827;
+  color: #d1d5db;
+  margin-top: 4rem;
+}
+
+/* =========================
+   FOOTER INNER SECTION
+   ========================= */
+.footer {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+/* =========================
+   GRID LAYOUT
+   ========================= */
+.box-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 6.5rem;
+}
+
+/* =========================
+   FOOTER BOXES
+   ========================= */
+.box h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+/* Links (both Link & anchor) */
+.box a {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.6rem;
+  font-size: 0.95rem;
+  color: #9ca3af;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+/* Icons */
+.box a i {
+  font-size: 0.85rem;
+  color: #6b7280;
+  transition: color 0.25s ease;
+}
+
+/* Hover effects */
+.box a:hover {
+  color: #ffffff;
+  transform: translateX(4px);
+}
+
+.box a:hover i {
+  color: #38bdf8;
+}
+
+/* =========================
+   CREDIT SECTION
+   ========================= */
+.credit {
+  margin-top: 3rem;
+  padding-top: 1.8rem;
+  border-top: 1px solid #374151;
+  text-align: center;
+}
+
+.credit img {
+  display: block;
+  margin: 0 auto 0.8rem;
+}
+
+.credit p {
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media (max-width: 768px) {
+  .footer {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .box-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .box a {
+    justify-content: center;
+  }
+}

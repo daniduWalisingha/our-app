@@ -1,0 +1,120 @@
+/* =========================
+   CONTACT PAGE
+   ========================= */
+
+.contact-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.contact-page h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  color: #213547;
+}
+
+.contact-intro {
+  font-size: 1.1rem;
+  margin-bottom: 2.5rem;
+  color: #4b5563;
+}
+
+/* =========================
+   LAYOUT
+   ========================= */
+
+.contact-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+/* =========================
+   FORM
+   ========================= */
+
+.contact-form {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.2rem;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+  color: #213547;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 0.65rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #1976d2;
+}
+
+/* Submit button */
+.contact-form button {
+  margin-top: 1rem;
+  padding: 0.7rem 2rem;
+  border-radius: 999px;
+  border: none;
+  background-color: #111827;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.contact-form button:hover {
+  background-color: #000000;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   CONTACT INFO
+   ========================= */
+
+.contact-info {
+  background: #f9fafb;
+  padding: 2rem;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+}
+
+.contact-info h3 {
+  margin-bottom: 0.5rem;
+  color: #213547;
+}
+
+.contact-info p {
+  margin-bottom: 1rem;
+  color: #374151;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 900px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+}

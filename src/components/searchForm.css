@@ -1,0 +1,40 @@
+/* Search form container */
+.search-form {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  max-width: 1000px;
+  margin: 1.5rem auto;
+}
+
+/* Make form fields align nicely */
+.search-form .MuiFormControl-root {
+  width: 100%;
+}
+
+/* Improve spacing between fields */
+.search-form > * {
+  margin-bottom: 0.75rem;
+}
+
+/* Button styling */
+.search-form button {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Improve focus visibility (accessibility) */
+.search-form input:focus,
+.search-form select:focus {
+  outline: none;
+}
+
+/* Responsive layout (tablet & below) */
+@media (max-width: 768px) {
+  .search-form {
+    padding: 1rem;
+  }
+}
