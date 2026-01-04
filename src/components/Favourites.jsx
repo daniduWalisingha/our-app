@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 
+// Handles dropping a property into the favourites list
 export default function Favourites({
   favourites,
   onAdd,
@@ -8,6 +9,8 @@ export default function Favourites({
 }) {
   const handleDrop = (e) => {
     e.preventDefault();
+
+      // Get dragged property data
     const data = e.dataTransfer.getData("property");
     if (data) {
       const property = JSON.parse(data);

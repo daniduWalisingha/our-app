@@ -14,7 +14,7 @@ export default function Navbar() {
         <ul className="nav-links">
           <li><Link to="/">Home</Link></li>
           <li><Link to="/buy">Buy</Link></li>
-          <li><Link to="/details">Details</Link></li>
+          <li><Link to="/details">Property</Link></li>
           <li><Link to="/sell">Sell</Link></li>
           <li><Link to="/search">Search</Link></li>
         </ul>
